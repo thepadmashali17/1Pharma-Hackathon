@@ -1,0 +1,13 @@
+# YOLO dataset configuration for Multi-QR Medicine Packs
+# Use absolute path to avoid resolver issues on Windows
+path: C:/Users/vikas/Desktop/Hackathon/multiqr-hackathon
+train: data/train/images
+val: data/train/images  # using train as val if no split provided
+
+names:
+  0: qr
+
+roboflow:
+  workspace: local
+  project: multiqr-hackathon
+
